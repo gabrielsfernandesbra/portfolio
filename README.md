@@ -15,7 +15,7 @@ Portfólio profissional desenvolvido com Flask e Python.
 
 Clone o repositório:
 
-    git clone https://github.com/gabrielsfernandesbra/portfolio
+    git clone https://github.com/gabrielsfernandesbra/portfolio.git
 
 Entre na pasta:
 
