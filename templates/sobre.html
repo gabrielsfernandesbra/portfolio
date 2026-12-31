@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+
+{% block title %}
+Sobre | Gabriel S. Fernandes
+{% endblock %}
+
+{% block content %}
+
+<section class="page">
+
+    <span class="eyebrow">
+        01 / SOBRE MIM
+    </span>
+
+    <h1>Minha trajetória na tecnologia.</h1>
+
+    <p class="intro">
+        Conhecimento, desenvolvimento contínuo e interesse
+        em construir soluções através da tecnologia.
+    </p>
+
+
+    <div class="content-card">
+
+        <h2>Apresentação</h2>
+
+        <p>
+            Sou {{ perfil.nome }}, desenvolvedor Backend,
+            formado em {{ perfil.formacao }}
+            pela {{ perfil.instituicao }}.
+        </p>
+
+        <p>
+            Meu interesse profissional está direcionado
+            à construção de sistemas, desenvolvimento
+            de APIs, integração de serviços e soluções
+            de software.
+        </p>
+
+    </div>
+
+
+    <div class="content-card">
+
+        <h2>Formação acadêmica</h2>
+
+        {% for item in formacao %}
+
+        <div class="timeline-item">
+
+            <span>{{ item.tipo }}</span>
+
+            <h3>{{ item.titulo }}</h3>
+
+            <p>
+                {{ item.instituicao }} · {{ item.local }}
+            </p>
+
+            <div class="mini-mapa">
+
+                <iframe
+                    src="https://maps.google.com/maps?q=URCAMP%20Bag%C3%A9%20RS&output=embed"
+                    loading="lazy"
+                    title="Localização da URCAMP">
+                </iframe>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+
+    {% if cursos %}
+
+    <div class="content-card">
+
+        <h2>Cursos e certificações</h2>
+
+        {% for curso in cursos %}
+
+        <div class="timeline-item">
+
+            <h3>{{ curso.nome }}</h3>
+
+            <p>{{ curso.instituicao }}</p>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    {% endif %}
+
+
+    <div class="content-card">
+
+        <h2>Áreas de conhecimento</h2>
+
+        <div class="skills">
+
+            {% for skill in habilidades.areas %}
+
+            <span>{{ skill }}</span>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+
+    <div class="content-card">
+
+        <h2>Tecnologias</h2>
+
+        <div class="skills">
+
+            {% for tecnologia in habilidades.tecnologias %}
+
+            <span>{{ tecnologia }}</span>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

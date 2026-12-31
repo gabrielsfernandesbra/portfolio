@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}
+Projetos | Gabriel S. Fernandes
+{% endblock %}
+
+{% block content %}
+
+<section class="page">
+
+    <span class="eyebrow">
+        02 / PORTFÓLIO
+    </span>
+
+    <h1>Projetos desenvolvidos.</h1>
+
+    <p class="intro">
+        Projetos e aplicações relacionados ao desenvolvimento
+        de software, APIs e soluções tecnológicas.
+    </p>
+
+
+    <div class="projects-grid">
+
+        {% for projeto in projetos %}
+
+        <article class="project-card">
+
+            <span class="eyebrow">
+                {{ projeto.numero }}
+            </span>
+
+            <h2>{{ projeto.nome }}</h2>
+
+            <p>{{ projeto.descricao }}</p>
+
+            <div class="skills">
+
+                {% for tecnologia in projeto.tecnologias %}
+
+                <span>{{ tecnologia }}</span>
+
+                {% endfor %}
+
+            </div>
+
+            <a href="{{ projeto.url }}"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link">
+
+                Ver no GitHub →
+
+            </a>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

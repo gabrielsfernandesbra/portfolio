@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}
+Início | Gabriel S. Fernandes
+{% endblock %}
+
+{% block content %}
+
+<section class="page hero">
+
+    <span class="eyebrow">
+        BACKEND DEVELOPER · BRASIL
+    </span>
+
+    <h1>
+        Gabriel S.<br>
+        <span>Fernandes.</span>
+    </h1>
+
+    <h2>{{ perfil.cargo }}</h2>
+
+    <p>
+        Formado em {{ perfil.formacao }}
+        pela {{ perfil.instituicao }}.
+
+        Tenho interesse no desenvolvimento de software,
+        construção de APIs e criação de soluções
+        tecnológicas eficientes.
+    </p>
+
+    <div class="actions">
+
+        <a href="{{ url_for('lista_projetos') }}"
+           class="button primary">
+            Conhecer projetos
+        </a>
+
+        <a href="{{ url_for('sobre') }}"
+           class="button secondary">
+            Minha trajetória
+        </a>
+
+    </div>
+
+    <span class="location">
+        LOCALIZAÇÃO ·
+        {{ perfil.cidade }},
+        {{ perfil.estado }},
+        {{ perfil.pais }}
+    </span>
+
+</section>
+
+{% endblock %}

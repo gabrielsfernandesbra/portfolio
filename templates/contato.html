@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block title %}
+Contato | Gabriel S. Fernandes
+{% endblock %}
+
+{% block content %}
+
+<section class="page contact-page">
+
+    <span class="eyebrow">
+        03 / CONTATO
+    </span>
+
+    <h1>Vamos conversar?</h1>
+
+    <p class="intro">
+        Estou aberto a oportunidades profissionais,
+        conexões e novas propostas na área de desenvolvimento.
+    </p>
+
+
+    <div class="contact-list">
+
+        <a href="{{ perfil.linkedin }}"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <span>LINKEDIN</span>
+
+            <h3>Entrar em contato</h3>
+
+        </a>
+
+
+        {% if perfil.email %}
+
+        <a href="mailto:{{ perfil.email }}">
+
+            <span>E-MAIL</span>
+
+            <h3>{{ perfil.email }}</h3>
+
+        </a>
+
+        {% endif %}
+
+
+        <!-- <a href="{{ perfil.github }}"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <span>GITHUB</span>
+
+            <h3>Conhecer meus repositórios</h3> -->
+
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}

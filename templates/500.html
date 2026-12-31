@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Erro interno{% endblock %}
+
+{% block content %}
+
+<section class="page contact-page">
+
+    <span class="eyebrow">ERRO 500</span>
+
+    <h1>Algo deu errado.</h1>
+
+    <p class="intro">
+        Ocorreu um erro interno.
+        Tente novamente mais tarde.
+    </p>
+
+    <a href="{{ url_for('inicio') }}"
+       class="button primary">
+        Voltar ao início
+    </a>
+
+</section>
+
+{% endblock %}
